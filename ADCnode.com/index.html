@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ADCnode | IoT, Arduino and Raspberry Pi Project Kits for Students</title>
+  <meta name="description"
+    content="Ready-made IoT, embedded and electrical project kits with tested code, wiring diagram and project report. Built by a working automation engineer.">
+  <meta property="og:title" content="ADCnode | IoT, Arduino and Raspberry Pi Project Kits for Students">
+  <meta property="og:description"
+    content="Ready-made IoT, embedded and electrical project kits with tested code, wiring diagram and project report. Built by a working automation engineer.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/logo-tagline.png">
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230B3B36'/%3E%3Crect x='3' y='3' width='26' height='26' rx='5' fill='none' stroke='%2312B886' stroke-width='2'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='sans-serif' font-size='13' font-weight='800' fill='%23FFFFFF'%3EA%3C/text%3E%3Ccircle cx='23' cy='21' r='2.5' fill='%2312B886'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Encode+Sans+Expanded:wght@500;600&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <script src="js/loader.js"></script>
+  <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+
+  <!-- Sticky Top Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="ADCnode home">
+        <img src="assets/logo.png" alt="ADCnode" class="brand-logo-img" width="800" height="168">
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html" aria-current="page">Home</a></li>
+          <li><a class="nav-link" href="projects.html">Projects</a></li>
+          <li><a class="nav-link" href="what-you-get.html">What You Get</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+                <div class="social-icons social-icons--header" aria-label="ADCnode social media links">
+<a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="social-icon-btn js-social-link" data-platform="instagram" aria-label="Instagram" title="Instagram"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" class="social-icon-btn js-social-link" data-platform="facebook" aria-label="Facebook" title="Facebook"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.41c0-3.025 1.792-4.697 4.533-4.697 1.312 0 2.686.236 2.686.236v2.97h-1.513c-1.491 0-1.956.93-1.956 1.886v2.268h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z"/></svg></a>
+          <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" class="social-icon-btn js-social-link" data-platform="youtube" aria-label="YouTube" title="YouTube"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3.02 3.02 0 0 0-2.12-2.14C19.52 3.55 12 3.55 12 3.55s-7.52 0-9.38.51A3.02 3.02 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8 3.02 3.02 0 0 0 2.12 2.14c1.86.51 9.38.51 9.38.51s7.52 0 9.38-.51a3.02 3.02 0 0 0 2.12-2.14A31.3 31.3 0 0 0 24 12a31.3 31.3 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg></a>
+          <a href="https://www.reddit.com/" target="_blank" rel="noopener noreferrer" class="social-icon-btn js-social-link" data-platform="reddit" aria-label="Reddit" title="Reddit"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0zm5.01 4.744c.688 0 1.25.561 1.25 1.249a1.25 1.25 0 0 1-2.498.056l-2.597-.547-.8 3.747c1.824.07 3.48.632 4.674 1.488.308-.309.73-.491 1.207-.491.968 0 1.754.786 1.754 1.754 0 .716-.435 1.333-1.01 1.614a3.111 3.111 0 0 1 .042.52c0 2.694-3.13 4.87-7.004 4.87-3.874 0-7.004-2.176-7.004-4.87 0-.183.015-.366.043-.534A1.748 1.748 0 0 1 4.028 12c0-.968.786-1.754 1.754-1.754.463 0 .898.196 1.207.49 1.207-.883 2.878-1.43 4.744-1.487l.885-4.182a.342.342 0 0 1 .14-.197.35.35 0 0 1 .238-.042l2.906.617a1.214 1.214 0 0 1 1.108-.701zM9.25 12C8.561 12 8 12.562 8 13.25c0 .687.561 1.248 1.25 1.248.687 0 1.248-.561 1.248-1.249 0-.688-.561-1.249-1.249-1.249zm5.5 0c-.687 0-1.248.561-1.248 1.25 0 .687.561 1.248 1.249 1.248.688 0 1.249-.561 1.249-1.249 0-.687-.562-1.249-1.25-1.249zm-5.466 3.99a.327.327 0 0 0-.231.094.33.33 0 0 0 0 .463c.842.842 2.484.913 2.961.913.477 0 2.105-.056 2.961-.913a.361.361 0 0 0 .029-.463.33.33 0 0 0-.464 0c-.547.533-1.684.73-2.512.73-.828 0-1.979-.196-2.512-.73a.326.326 0 0 0-.232-.095z"/></svg></a>
+          <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="social-icon-btn js-social-link" data-platform="github" aria-label="GitHub" title="GitHub"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-1.96c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.13v3.16c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg></a>
+        </div>
+        <div class="header-auth-group js-auth-logged-out">
+          <button type="button" class="btn btn-outline btn-sm js-open-login">Login</button>
+          <button type="button" class="btn btn-primary btn-sm header-signup-btn js-open-signup">Sign Up</button>
+        </div>
+        <div class="header-auth-group js-auth-logged-in" hidden>
+          <span class="header-account-chip">
+            <span class="auth-avatar js-auth-avatar" aria-hidden="true"></span>
+            <span class="auth-username js-auth-username"></span>
+          </span>
+          <button type="button" class="btn btn-outline btn-sm js-logout-btn">Log out</button>
+        </div>
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-toggle" aria-expanded="false"
+          aria-controls="mobile-nav-panel" aria-label="Open navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-nav-panel" class="mobile-nav-panel" hidden>
+      <nav aria-label="Mobile">
+        <ul class="mobile-nav-list">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="what-you-get.html">What You Get</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="mobile-nav-actions js-auth-logged-out">
+          <button type="button" class="btn btn-outline btn-sm js-open-login">Login</button>
+          <button type="button" class="btn btn-primary btn-sm js-open-signup">Sign Up</button>
+        </div>
+        <div class="mobile-nav-account js-auth-logged-in" hidden>
+          <span class="mobile-nav-account-info">
+            <span class="auth-avatar js-auth-avatar" aria-hidden="true"></span>
+            <span class="js-auth-username"></span>
+          </span>
+          <button type="button" class="btn btn-outline btn-sm js-logout-btn">Log out</button>
+        </div>
+        <div class="social-icons social-icons--mobile" aria-label="ADCnode social media links">
+<a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="social-icon-btn js-social-link" data-platform="instagram" aria-label="Instagram" title="Instagram"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" class="social-icon-btn js-social-link" data-platform="facebook" aria-label="Facebook" title="Facebook"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.41c0-3.025 1.792-4.697 4.533-4.697 1.312 0 2.686.236 2.686.236v2.97h-1.513c-1.491 0-1.956.93-1.956 1.886v2.268h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z"/></svg></a>
+          <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" class="social-icon-btn js-social-link" data-platform="youtube" aria-label="YouTube" title="YouTube"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3.02 3.02 0 0 0-2.12-2.14C19.52 3.55 12 3.55 12 3.55s-7.52 0-9.38.51A3.02 3.02 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8 3.02 3.02 0 0 0 2.12 2.14c1.86.51 9.38.51 9.38.51s7.52 0 9.38-.51a3.02 3.02 0 0 0 2.12-2.14A31.3 31.3 0 0 0 24 12a31.3 31.3 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg></a>
+          <a href="https://www.reddit.com/" target="_blank" rel="noopener noreferrer" class="social-icon-btn js-social-link" data-platform="reddit" aria-label="Reddit" title="Reddit"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0zm5.01 4.744c.688 0 1.25.561 1.25 1.249a1.25 1.25 0 0 1-2.498.056l-2.597-.547-.8 3.747c1.824.07 3.48.632 4.674 1.488.308-.309.73-.491 1.207-.491.968 0 1.754.786 1.754 1.754 0 .716-.435 1.333-1.01 1.614a3.111 3.111 0 0 1 .042.52c0 2.694-3.13 4.87-7.004 4.87-3.874 0-7.004-2.176-7.004-4.87 0-.183.015-.366.043-.534A1.748 1.748 0 0 1 4.028 12c0-.968.786-1.754 1.754-1.754.463 0 .898.196 1.207.49 1.207-.883 2.878-1.43 4.744-1.487l.885-4.182a.342.342 0 0 1 .14-.197.35.35 0 0 1 .238-.042l2.906.617a1.214 1.214 0 0 1 1.108-.701zM9.25 12C8.561 12 8 12.562 8 13.25c0 .687.561 1.248 1.25 1.248.687 0 1.248-.561 1.248-1.249 0-.688-.561-1.249-1.249-1.249zm5.5 0c-.687 0-1.248.561-1.248 1.25 0 .687.561 1.248 1.249 1.248.688 0 1.249-.561 1.249-1.249 0-.687-.562-1.249-1.25-1.249zm-5.466 3.99a.327.327 0 0 0-.231.094.33.33 0 0 0 0 .463c.842.842 2.484.913 2.961.913.477 0 2.105-.056 2.961-.913a.361.361 0 0 0 .029-.463.33.33 0 0 0-.464 0c-.547.533-1.684.73-2.512.73-.828 0-1.979-.196-2.512-.73a.326.326 0 0 0-.232-.095z"/></svg></a>
+          <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="social-icon-btn js-social-link" data-platform="github" aria-label="GitHub" title="GitHub"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-1.96c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.13v3.16c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg></a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="hero-tagline">Arduino &middot; Raspberry Pi &middot; Pico &middot; ESP32</p>
+          <h1>Ready-made project kits for engineering students.</h1>
+          <p class="hero-subline">
+            IoT, embedded systems and electrical projects built on Arduino, Raspberry Pi, Pico and ESP32. Working
+            hardware, tested code, wiring diagram and project report in one kit.
+          </p>
+          <div class="hero-actions">
+            <a href="projects.html" class="btn btn-outline">Browse Projects</a>
+            <a href="https://wa.me/917010530507?text=Hi%20ADCnode%2C%20I%20would%20like%20to%20enquire%20about%20a%20project%20kit."
+              target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp js-whatsapp-link"
+              data-message="Hi ADCnode, I would like to enquire about a project kit."><svg width="18" height="18"
+                viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.01c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.37-.14-.19-1.18-1.57-1.18-3 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.75 1.24 1.62 2.01 1.11.99 2.05 1.3 2.34 1.44.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.14.48.22.55.34.07.12.07.69-.17 1.37z" />
+              </svg><span>Chat on WhatsApp</span></a>
+          </div>
+          <p class="hero-price-line">Kits starting from ₹550.</p>
+          <ul class="hero-trust-row">
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg><span>Built and tested on real hardware</span></li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg><span>Online support after delivery</span></li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg><span>Delivery across India</span></li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg><span>Secure UPI payment</span></li>
+          </ul>
+        </div>
+
+        <aside class="hero-spec-panel" aria-label="Standard kit specifications">
+          <div class="hero-spec-title">Inside every ADCnode kit</div>
+          <ul class="hero-spec-list">
+            <li class="hero-spec-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              <span>Tested hardware kit: boards, sensors, and modules, wired and checked</span>
+            </li>
+            <li class="hero-spec-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              <span>Working source code: ready to upload, with clear comments</span>
+            </li>
+            <li class="hero-spec-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              <span>Wiring diagram and editable project report for your college format</span>
+            </li>
+            <li class="hero-spec-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              <span>Explanation video call and 30 days of WhatsApp or email support</span>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Pick your project area -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Pick your project area</span>
+          <h2>Choose what you want to build</h2>
+        </div>
+
+        <div class="category-links-grid--five">
+          <a href="projects.html?category=iot" class="category-link-card">
+            <span class="category-card-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"
+                fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12.55a11 11 0 0 1 14.08 0" />
+                <path d="M1.42 9a16 16 0 0 1 21.16 0" />
+                <path d="M8.53 16.11a6 6 0 0 1 6.95 0" />
+                <line x1="12" y1="20" x2="12.01" y2="20" />
+              </svg></span>
+            <h3>IoT projects</h3>
+            <p>Sensors that send data to your phone or the cloud.</p>
+            <span class="category-link-cta">Explore IoT &rarr;</span>
+          </a>
+          <a href="projects.html?category=arduino" class="category-link-card">
+            <span class="category-card-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"
+                fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="4" width="16" height="16" rx="2" />
+                <rect x="9" y="9" width="6" height="6" />
+                <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3" />
+              </svg></span>
+            <h3>Arduino projects</h3>
+            <p>Classic microcontroller projects for beginners and mini projects.</p>
+            <span class="category-link-cta">Explore Arduino &rarr;</span>
+          </a>
+          <a href="projects.html?category=rpi" class="category-link-card">
+            <span class="category-card-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"
+                fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2" />
+                <line x1="8" y1="21" x2="16" y2="21" />
+                <line x1="12" y1="17" x2="12" y2="21" />
+              </svg></span>
+            <h3>Raspberry Pi and Pico</h3>
+            <p>More powerful boards for advanced and final-year work.</p>
+            <span class="category-link-cta">Explore Pi &amp; Pico &rarr;</span>
+          </a>
+          <a href="projects.html?category=embedded" class="category-link-card">
+            <span class="category-card-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"
+                fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="3" />
+                <path
+                  d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.09a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.09a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+              </svg></span>
+            <h3>Embedded systems</h3>
+            <p>Robots, controllers, and monitoring devices.</p>
+            <span class="category-link-cta">Explore Embedded &rarr;</span>
+          </a>
+          <a href="projects.html?category=electrical" class="category-link-card">
+            <span class="category-card-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"
+                fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+              </svg></span>
+            <h3>Electrical projects</h3>
+            <p>Power, motor, and protection systems.</p>
+            <span class="category-link-cta">Explore Electrical &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- What you get -->
+    <section class="section section--subtle">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">What you get</span>
+          <h2>Everything you need to present with confidence</h2>
+        </div>
+
+        <ul class="features-grid">
+          <li class="feature-card">
+            <div class="feature-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="6" y="6" width="12" height="12" rx="1" />
+                <path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4" />
+              </svg></div>
+            <h3>Tested hardware kit</h3>
+            <p>Boards, sensors, and modules, wired and checked.</p>
+          </li>
+          <li class="feature-card">
+            <div class="feature-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6" />
+                <polyline points="8 6 2 12 8 18" />
+              </svg></div>
+            <h3>Working source code</h3>
+            <p>Ready to upload, with comments that explain each part.</p>
+          </li>
+          <li class="feature-card">
+            <div class="feature-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="5" cy="6" r="2" />
+                <circle cx="19" cy="18" r="2" />
+                <path d="M7 6h5v12h5" />
+              </svg></div>
+            <h3>Wiring and circuit diagram</h3>
+            <p>Clear, so you can rebuild it yourself.</p>
+          </li>
+          <li class="feature-card">
+            <div class="feature-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                <polyline points="14 2 14 8 20 8" />
+                <line x1="8" y1="13" x2="16" y2="13" />
+                <line x1="8" y1="17" x2="14" y2="17" />
+              </svg></div>
+            <h3>Project report</h3>
+            <p>The document your college asks for, ready to edit with your details.</p>
+          </li>
+          <li class="feature-card">
+            <div class="feature-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="23 7 16 12 23 17 23 7" />
+                <rect x="1" y="5" width="15" height="14" rx="2" />
+              </svg></div>
+            <h3>Explanation call</h3>
+            <p>A video call to walk through how the project works.</p>
+          </li>
+          <li class="feature-card">
+            <div class="feature-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+              </svg></div>
+            <h3>Online support</h3>
+            <p>Help on WhatsApp or email after delivery.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">How it works</span>
+          <h2>Three simple steps</h2>
+        </div>
+
+        <ol class="steps-grid">
+          <li class="step-card">
+            <span class="step-number">STEP 01</span>
+            <h3>Choose a project</h3>
+            <p>Browse the kits or tell us what your college requires.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-number">STEP 02</span>
+            <h3>Pay securely</h3>
+            <p>Scan the UPI QR code or use the payment link.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-number">STEP 03</span>
+            <h3>Receive your kit and files</h3>
+            <p>We ship the hardware and send the code, diagrams, and report.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Why ADCnode -->
+    <section class="section section--subtle">
+      <div class="container">
+        <div class="why-card">
+          <span class="section-eyebrow">Why ADCnode</span>
+          <h2>Built by an engineer, not copied from a template</h2>
+          <p>
+            Every kit is designed, wired, and tested by a working automation engineer with over 7+ years of hands-on
+            experience in PLC, robot, vision, and sensor systems. You get a project you can actually explain to your
+            guide and examiner.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Student Colleges Slider -->
+    <section class="section clients-section" aria-labelledby="colleges-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Our Clients</span>
+          <h2 id="colleges-heading">Students From Leading Colleges</h2>
+          <p>Trusted by engineering, diploma, and school students building real working projects.</p>
+        </div>
+      </div>
+
+      <div class="marquee-wrapper" role="region" aria-label="Sliding showcase of student colleges">
+        <div class="marquee-row">
+          <div class="marquee-track">
+            <div class="college-logo-card"><img src="assets/colleges/hindusthan.png" alt="Hindusthan Institute of Technology" loading="lazy"></div>
+            <div class="college-logo-card"><img src="assets/colleges/madras-engineering.png" alt="Madras Engineering College" loading="lazy"></div>
+            <div class="college-logo-card"><img src="assets/colleges/bharath.png" alt="Bharath Institute of Higher Education and Research" loading="lazy"></div>
+            <div class="college-logo-card"><img src="assets/colleges/rrase.png" alt="RRASE College of Engineering" loading="lazy"></div>
+            <div class="college-logo-card"><img src="assets/colleges/crescent.jpg" alt="B.S. Abdur Rahman Crescent Institute of Science and Technology" loading="lazy"></div>
+            <div class="college-logo-card"><img src="assets/colleges/adj-polytechnic.jpg" alt="A.D.J. Dharmambal Polytechnic College, Nagapattinam" loading="lazy"></div>
+            <div class="college-logo-card"><img src="assets/colleges/vdp-college.jpg" alt="Valivalam Desikar Polytechnic College, Nagapattinam" loading="lazy"></div>
+            <div class="college-logo-card"><img src="assets/colleges/partner-college.svg" alt="Partner Engineering College" loading="lazy"></div>
+          </div>
+          <div class="marquee-track" aria-hidden="true">
+            <div class="college-logo-card"><img src="assets/colleges/hindusthan.png" alt="" loading="lazy"></div>
+            <div class="college-logo-card"><img src="assets/colleges/madras-engineering.png" alt="" loading="lazy"></div>
+            <div class="college-logo-card"><img src="assets/colleges/bharath.png" alt="" loading="lazy"></div>
+            <div class="college-logo-card"><img src="assets/colleges/rrase.png" alt="" loading="lazy"></div>
+            <div class="college-logo-card"><img src="assets/colleges/crescent.jpg" alt="" loading="lazy"></div>
+            <div class="college-logo-card"><img src="assets/colleges/adj-polytechnic.jpg" alt="" loading="lazy"></div>
+            <div class="college-logo-card"><img src="assets/colleges/vdp-college.jpg" alt="" loading="lazy"></div>
+            <div class="college-logo-card"><img src="assets/colleges/partner-college.svg" alt="" loading="lazy"></div>
+          </div>
+        </div>
+        <div class="marquee-row marquee-row--reverse">
+          <div class="marquee-track">
+            <div class="college-logo-card"><img src="assets/colleges/rrase.png" alt="RRASE College of Engineering" loading="lazy"></div>
+            <div class="college-logo-card"><img src="assets/colleges/vdp-college.jpg" alt="Valivalam Desikar Polytechnic College, Nagapattinam" loading="lazy"></div>
+            <div class="college-logo-card"><img src="assets/colleges/partner-college.svg" alt="Partner Engineering College" loading="lazy"></div>
+            <div class="college-logo-card"><img src="assets/colleges/madras-engineering.png" alt="Madras Engineering College" loading="lazy"></div>
+            <div class="college-logo-card"><img src="assets/colleges/adj-polytechnic.jpg" alt="A.D.J. Dharmambal Polytechnic College, Nagapattinam" loading="lazy"></div>
+            <div class="college-logo-card"><img src="assets/colleges/crescent.jpg" alt="B.S. Abdur Rahman Crescent Institute of Science and Technology" loading="lazy"></div>
+            <div class="college-logo-card"><img src="assets/colleges/bharath.png" alt="Bharath Institute of Higher Education and Research" loading="lazy"></div>
+            <div class="college-logo-card"><img src="assets/colleges/hindusthan.png" alt="Hindusthan Institute of Technology" loading="lazy"></div>
+          </div>
+          <div class="marquee-track" aria-hidden="true">
+            <div class="college-logo-card"><img src="assets/colleges/rrase.png" alt="" loading="lazy"></div>
+            <div class="college-logo-card"><img src="assets/colleges/vdp-college.jpg" alt="" loading="lazy"></div>
+            <div class="college-logo-card"><img src="assets/colleges/partner-college.svg" alt="" loading="lazy"></div>
+            <div class="college-logo-card"><img src="assets/colleges/madras-engineering.png" alt="" loading="lazy"></div>
+            <div class="college-logo-card"><img src="assets/colleges/adj-polytechnic.jpg" alt="" loading="lazy"></div>
+            <div class="college-logo-card"><img src="assets/colleges/crescent.jpg" alt="" loading="lazy"></div>
+            <div class="college-logo-card"><img src="assets/colleges/bharath.png" alt="" loading="lazy"></div>
+            <div class="college-logo-card"><img src="assets/colleges/hindusthan.png" alt="" loading="lazy"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Request a project (lead form) -->
+    <section class="section section--subtle">
+      <div class="container">
+        <div class="lead-card">
+          <div class="section-header" style="margin-bottom: 1.5rem;">
+            <span class="section-eyebrow">Request a project</span>
+            <h2>Tell us what you need</h2>
+          </div>
+
+          <form id="lead-form" class="lead-form-grid">
+            <div class="form-field">
+              <label for="lead-name">Name <span aria-hidden="true">*</span></label>
+              <input type="text" id="lead-name" name="name" autocomplete="name" required placeholder="Your full name">
+            </div>
+
+            <div class="form-field">
+              <label for="lead-phone">Phone number <span aria-hidden="true">*</span></label>
+              <input type="tel" id="lead-phone" name="phone" autocomplete="tel" inputmode="numeric" required
+                placeholder="10-digit WhatsApp number">
+            </div>
+
+            <div class="form-field">
+              <label for="lead-college">College <span aria-hidden="true">*</span></label>
+              <input type="text" id="lead-college" name="college" autocomplete="organization" required
+                placeholder="Your college or school">
+            </div>
+
+            <div class="form-field">
+              <label for="lead-year">Current year <span aria-hidden="true">*</span></label>
+              <select id="lead-year" name="year" required>
+                <option value="">Select year</option>
+                <option value="1st Year">1st Year</option>
+                <option value="2nd Year">2nd Year</option>
+                <option value="3rd Year">3rd Year</option>
+                <option value="Final Year">Final Year</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="lead-branch">Branch <span aria-hidden="true">*</span></label>
+              <input type="text" id="lead-branch" name="branch" required placeholder="Example: ECE, EEE, CSE, Mech">
+            </div>
+
+            <div class="form-field">
+              <label for="lead-project">Project interest <span aria-hidden="true">*</span></label>
+              <input type="text" id="lead-project" name="project" required
+                placeholder="IoT, Arduino, Raspberry Pi, or custom topic">
+            </div>
+
+            <div class="form-field lead-form-full">
+              <label for="lead-message">Message <span aria-hidden="true">*</span></label>
+              <textarea id="lead-message" name="message" required
+                placeholder="Share your deadline, requirements, or budget"></textarea>
+            </div>
+
+            <div class="lead-form-full">
+              <button type="submit" class="btn btn-primary">Send Request</button>
+              <p class="lead-reply-note">We reply on WhatsApp, usually within 24 hours.</p>
+              <div id="lead-form-status" class="form-status form-status--success" role="status" aria-live="polite"
+                hidden></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final Call to Action -->
+    <section class="section">
+      <div class="container">
+        <div class="final-cta-card">
+          <h2>Not sure which project to pick?</h2>
+          <p>Message us your branch and year. We will suggest a project that fits your syllabus and budget.</p>
+          <a href="https://wa.me/917010530507?text=Hi%20ADCnode%2C%20I%20would%20like%20help%20choosing%20a%20project%20kit."
+            target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp js-whatsapp-link"
+            data-message="Hi ADCnode, I would like help choosing a project kit."><svg width="18" height="18"
+              viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.01c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.37-.14-.19-1.18-1.57-1.18-3 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.75 1.24 1.62 2.01 1.11.99 2.05 1.3 2.34 1.44.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.14.48.22.55.34.07.12.07.69-.17 1.37z" />
+            </svg><span>Chat on WhatsApp</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-logo brand-logo--footer" aria-label="ADCnode home">
+            <img src="assets/logo-tagline.png" alt="ADCnode — Ready-Made Kits | Real Engineering"
+              class="brand-logo-footer-img" width="960" height="235">
+          </a>
+          <p class="footer-desc">
+            I make ready-to-build project kits on Arduino, Raspberry Pi, Pico, and ESP32. Every kit is designed and tested by a working automation engineer, so you can build it, understand it, and present it with confidence.
+          </p>
+        </div>
+
+        <div>
+          <div class="footer-heading">Quick Links</div>
+          <ul class="footer-links">
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg><a href="index.html">Home</a></li>
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg><a href="projects.html">Projects</a></li>
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg><a href="what-you-get.html">What You Get</a></li>
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><a href="about.html">About</a></li>
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><a href="contact.html">Contact</a></li>
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg><a href="faq.html">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-heading">Contact Details</div>
+          <ul class="footer-links">
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><a href="mailto:adcnode@gmail.com">adcnode@gmail.com</a></li>
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><a class="js-phone-display" href="tel:+917010530507">+91 70105 30507</a></li>
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Chennai, Tamil Nadu, India</span></li>
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg><a href="what-you-get.html#payment">UPI Payment</a></li>
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg><a href="manage.html">Manage Catalog</a></li>
+          </ul>
+          <div class="social-icons social-icons--footer" aria-label="ADCnode social media links">
+<a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="social-icon-btn js-social-link" data-platform="instagram" aria-label="Instagram" title="Instagram"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" class="social-icon-btn js-social-link" data-platform="facebook" aria-label="Facebook" title="Facebook"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.41c0-3.025 1.792-4.697 4.533-4.697 1.312 0 2.686.236 2.686.236v2.97h-1.513c-1.491 0-1.956.93-1.956 1.886v2.268h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z"/></svg></a>
+            <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" class="social-icon-btn js-social-link" data-platform="youtube" aria-label="YouTube" title="YouTube"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3.02 3.02 0 0 0-2.12-2.14C19.52 3.55 12 3.55 12 3.55s-7.52 0-9.38.51A3.02 3.02 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8 3.02 3.02 0 0 0 2.12 2.14c1.86.51 9.38.51 9.38.51s7.52 0 9.38-.51a3.02 3.02 0 0 0 2.12-2.14A31.3 31.3 0 0 0 24 12a31.3 31.3 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg></a>
+            <a href="https://www.reddit.com/" target="_blank" rel="noopener noreferrer" class="social-icon-btn js-social-link" data-platform="reddit" aria-label="Reddit" title="Reddit"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0zm5.01 4.744c.688 0 1.25.561 1.25 1.249a1.25 1.25 0 0 1-2.498.056l-2.597-.547-.8 3.747c1.824.07 3.48.632 4.674 1.488.308-.309.73-.491 1.207-.491.968 0 1.754.786 1.754 1.754 0 .716-.435 1.333-1.01 1.614a3.111 3.111 0 0 1 .042.52c0 2.694-3.13 4.87-7.004 4.87-3.874 0-7.004-2.176-7.004-4.87 0-.183.015-.366.043-.534A1.748 1.748 0 0 1 4.028 12c0-.968.786-1.754 1.754-1.754.463 0 .898.196 1.207.49 1.207-.883 2.878-1.43 4.744-1.487l.885-4.182a.342.342 0 0 1 .14-.197.35.35 0 0 1 .238-.042l2.906.617a1.214 1.214 0 0 1 1.108-.701zM9.25 12C8.561 12 8 12.562 8 13.25c0 .687.561 1.248 1.25 1.248.687 0 1.248-.561 1.248-1.249 0-.688-.561-1.249-1.249-1.249zm5.5 0c-.687 0-1.248.561-1.248 1.25 0 .687.561 1.248 1.249 1.248.688 0 1.249-.561 1.249-1.249 0-.687-.562-1.249-1.25-1.249zm-5.466 3.99a.327.327 0 0 0-.231.094.33.33 0 0 0 0 .463c.842.842 2.484.913 2.961.913.477 0 2.105-.056 2.961-.913a.361.361 0 0 0 .029-.463.33.33 0 0 0-.464 0c-.547.533-1.684.73-2.512.73-.828 0-1.979-.196-2.512-.73a.326.326 0 0 0-.232-.095z"/></svg></a>
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="social-icon-btn js-social-link" data-platform="github" aria-label="GitHub" title="GitHub"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-1.96c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.13v3.16c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Copyright &copy; 2026 <strong class="footer-brand-highlight">ADCnode</strong>, all rights reserved. &middot; Chennai, Tamil Nadu, India</span>
+        <div class="footer-legal-links">
+          <a href="privacy-policy.html">Privacy Policy</a>
+          <a href="terms.html">Terms &amp; Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Enquiry Bubble -->
+  <a href="https://wa.me/917010530507?text=Hi%20ADCnode%2C%20I%20would%20like%20to%20enquire%20about%20a%20project%20kit."
+    target="_blank" rel="noopener noreferrer" class="floating-whatsapp js-whatsapp-link"
+    data-message="Hi ADCnode, I would like to enquire about a project kit."
+    aria-label="Enquire with ADCnode on WhatsApp" title="Enquire on WhatsApp">
+    <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path
+        d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.01c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.37-.14-.19-1.18-1.57-1.18-3 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.75 1.24 1.62 2.01 1.11.99 2.05 1.3 2.34 1.44.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.14.48.22.55.34.07.12.07.69-.17 1.37z" />
+    </svg>
+  </a>
+
+  <script src="data/config.js"></script>
+  <script src="data/catalog.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/cursor.js"></script>
+</body>
+
+</html>
